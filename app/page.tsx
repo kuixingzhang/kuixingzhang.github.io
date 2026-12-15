@@ -1,4 +1,5 @@
 import SiteHeader from "@/components/SiteHeader";
+import PathologyIntro from "@/components/PathologyIntro";
 export default function HomePage() {
   return (
     <>
@@ -19,13 +20,7 @@ export default function HomePage() {
 
         <section className="section">
           <div className="site-container">
-            <h2 className="section-heading">Professional Resources</h2>
-
-            <p className="section-description">
-              Practical tools and resources supporting professional practice,
-              education, and continuous improvement in pathology.
-            </p>
-
+            <PathologyIntro />
           </div>
         </section>
       </main>

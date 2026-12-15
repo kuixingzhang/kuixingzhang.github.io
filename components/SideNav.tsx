@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -44,6 +45,23 @@ const HIDE_ON = ["/login"];
 function isActive(match: string | undefined, pathname: string) {
   if (!match) return false;
   return pathname === match || pathname.startsWith(match + "/");
+}
+
+/** The photo at the top of the sidebar. It links to the home page. */
+function SidebarPhoto({ onNavigate }: { onNavigate?: () => void }) {
+  return (
+    <Link href="/" className={styles.photoLink} aria-label="Home" onClick={onNavigate}>
+      <Image
+        src="/images/office.jpg"
+        alt="Pathologist examining a slide under a microscope"
+        width={960}
+        height={640}
+        sizes="240px"
+        className={styles.photo}
+        priority
+      />
+    </Link>
+  );
 }
 
 function NavList({ pathname, onNavigate }: { pathname: string; onNavigate?: () => void }) {
@@ -104,6 +122,7 @@ export default function SideNav() {
     <>
       {/* Desktop: fixed-width column that stays in view while the page scrolls */}
       <aside className={styles.aside}>
+        <SidebarPhoto />
         <NavList pathname={pathname} />
       </aside>
 
@@ -126,6 +145,7 @@ export default function SideNav() {
             onClick={() => setOpen(false)}
           />
           <div id="mobile-nav" className={styles.drawer}>
+            <SidebarPhoto onNavigate={() => setOpen(false)} />
             <NavList pathname={pathname} onNavigate={() => setOpen(false)} />
           </div>
         </div>

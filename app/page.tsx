@@ -6,18 +6,6 @@ export default function HomePage() {
       <SiteHeader />
 
       <main>
-        <section className="hero">
-          <div className="site-container">
-            <p className="eyebrow">Anatomic & Clinical Pathology</p>
-
-            <h1>
-              Diagnostic Excellence.
-              <br />
-              Clinical Insight.
-            </h1>
-          </div>
-        </section>
-
         <section className="section">
           <div className="site-container">
             <PathologyIntro />

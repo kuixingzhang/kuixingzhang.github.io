@@ -1,5 +1,6 @@
 import SiteHeader from "@/components/SiteHeader";
 import PathologyIntro from "@/components/PathologyIntro";
+import PhotoJourney from "@/components/PhotoJourney";
 export default function HomePage() {
   return (
     <>
@@ -9,6 +10,7 @@ export default function HomePage() {
         <section className="section">
           <div className="site-container">
             <PathologyIntro />
+            <PhotoJourney />
           </div>
         </section>
       </main>

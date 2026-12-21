@@ -1,0 +1,80 @@
+.wrap {
+  margin-top: 3rem;
+}
+
+.head {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.sub {
+  margin: 0.35rem 0 0;
+  color: #6b6b6b;
+  font-size: 0.95rem;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+.item {
+  margin: 0;
+}
+
+.figure {
+  margin: 0;
+}
+
+.frame {
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #eee;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.frame:hover .img,
+.frame:focus-visible .img {
+  transform: scale(1.03);
+}
+
+.caption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  color: #9a9a9a;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.9rem;
+  }
+}

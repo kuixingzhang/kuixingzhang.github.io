@@ -37,6 +37,11 @@ const NAV_ITEMS = [
     href: "/documents",
     match: "/documents",
   },
+  {
+    label: "5. Journey",
+    title: "From Red Scarf to Microscope",
+    href: "/#journey",
+  },
 ];
 
 /** The sidebar is not shown on these paths (and anything under them). */

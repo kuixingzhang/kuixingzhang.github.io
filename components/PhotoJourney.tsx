@@ -11,7 +11,6 @@ import styles from "./PhotoJourney.module.css";
 const PHOTOS = [
   { src: "/images/journey/journey-01.jpg", w: 520, h: 825, caption: "Early school years", focus: "50% 35%" },
   { src: "/images/journey/journey-02.jpg", w: 1024, h: 1536, caption: "Teenage years", focus: "50% 35%" },
-  { src: "/images/journey/journey-03.jpg", w: 864, h: 1184, caption: "Young adulthood" },
   { src: "/images/journey/journey-04.jpg", w: 832, h: 1248, caption: "Student years", focus: "50% 35%" },
   { src: "/images/journey/journey-05.jpg", w: 1009, h: 1600, caption: "Graduation day", focus: "50% 30%" },
   { src: "/images/journey/journey-06.jpg", w: 1600, h: 1098, caption: "On the road", focus: "48% 60%" },

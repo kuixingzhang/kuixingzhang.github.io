@@ -93,6 +93,43 @@ export const sjtu: Gallery = {
   ],
 };
 
+export const ucsd: Gallery = {
+  slug: "ucsd",
+  title: "University of California, San Diego",
+  cover: "ucsd-14-coronado.jpg",
+  photos: [
+    { file: "ucsd-01-dr-dan-oconnor-1.jpg", caption: "Dr. Dan O'Connor" },
+    { file: "ucsd-02-dr-dan-oconnor-2.jpg", caption: "With Dr. Dan O'Connor and Dr. Jose Pablo Miramontes-Gonzalez in the lab" },
+    { file: "ucsd-03-dr-dan-oconnor-3.jpg", caption: "With Dr. Dan O'Connor and a lab friend" },
+    { file: "ucsd-04-dr-pablo.jpg", caption: "With Dr. Jose Pablo Miramontes-Gonzalez in the lab" },
+    { file: "ucsd-05-lab-friends-6.jpg", caption: "With lab friends" },
+    { file: "ucsd-06-lab-friends-5.jpg", caption: "With lab friends" },
+    { file: "ucsd-07-lab-friends-3.jpg", caption: "Lunch with lab friends" },
+    { file: "ucsd-08-lab-friends-1.jpg", caption: "With a lab friend" },
+    { file: "ucsd-09-lab-friends-2.jpg", caption: "Dinner with a lab friend" },
+    { file: "ucsd-10-dr-wei-wang.jpg", caption: "With Dr. Wei Wang" },
+    { file: "ucsd-11-lab-friends-4.jpg", caption: "With a lab friend", focus: "50% 62%" },
+    { file: "ucsd-12-kellie-oconnor.jpg", caption: "Birthday celebration with Kellie O'Connor" },
+    { file: "ucsd-13-san-diego-utc.jpg", caption: "UTC, San Diego" },
+    { file: "ucsd-14-coronado.jpg", caption: "Coronado, with the San Diego skyline" },
+    { file: "ucsd-15-old-town.jpg", caption: "Old Town, San Diego", focus: "50% 16%" },
+    { file: "ucsd-16-san-diego-zoo.jpg", caption: "San Diego Zoo", focus: "50% 31%" },
+    { file: "ucsd-17-playground.jpg", caption: "At the playground", focus: "50% 36%" },
+    { file: "ucsd-18-julian-1.jpg", caption: "Julian, California" },
+    { file: "ucsd-19-julian-2.jpg", caption: "Family trip to Julian, California" },
+    { file: "ucsd-20-dennys-restaurant.jpg", caption: "Denny's restaurant" },
+    { file: "ucsd-21-stanford-1.jpg", caption: "Hoover Tower, Stanford University" },
+    { file: "ucsd-22-stanford-2.jpg", caption: "Memorial Church, Stanford University" },
+    { file: "ucsd-23-stanford-3.jpg", caption: "Inside Memorial Church, Stanford University" },
+    { file: "ucsd-24-stanford-4.jpg", caption: "In front of Memorial Church, Stanford University" },
+    { file: "ucsd-25-stanford-5.jpg", caption: "With a friend at Stanford University" },
+    { file: "ucsd-26-stanford-6.jpg", caption: "The Burghers of Calais, Stanford University" },
+    { file: "ucsd-27-hawaii-1.jpg", caption: "USS Arizona mural, Hawaii" },
+    { file: "ucsd-28-hawaii-2.jpg", caption: "USS Arizona mural, Hawaii" },
+    { file: "ucsd-29-empire-state-building.jpg", caption: "Empire State Building, New York" },
+  ],
+};
+
 export const uci: Gallery = {
   slug: "uci",
   title: "University of California, Irvine",
@@ -139,4 +176,4 @@ export const uci: Gallery = {
 };
 
 /** The order used on the Photo Galleries page. */
-export const GALLERIES: Gallery[] = [shandong, sjtu, uci];
+export const GALLERIES: Gallery[] = [shandong, sjtu, ucsd, uci];

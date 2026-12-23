@@ -175,5 +175,23 @@ export const uci: Gallery = {
   ],
 };
 
+export const ucla: Gallery = {
+  slug: "ucla",
+  title: "University of California, Los Angeles",
+  cover: "ucla-01-graduation-2020.jpg",
+  photos: [
+    { file: "ucla-01-graduation-2020.jpg", caption: "Completing the GI and liver pathology fellowship, June 30, 2020" },
+    { file: "ucla-02-santa-monica.jpg", caption: "At UCLA Santa Monica" },
+    { file: "ucla-03-dr-cherise-meyerson.jpg", caption: "With Dr. Cherise Meyerson", focus: "50% 37%" },
+    { file: "ucla-04-dr-guodong-li-dr-fanglin-zhang.jpg", caption: "With Dr. Guodong Li and Dr. Fanglin Zhang" },
+    { file: "ucla-05-dr-hanlin-wang-1.jpg", caption: "With Dr. Hanlin Wang at Geisinger" },
+    { file: "ucla-06-dr-hanlin-wang-2.jpg", caption: "With Dr. Hanlin Wang at Geisinger", focus: "50% 47%" },
+    { file: "ucla-07-campus-1.jpg", caption: "Powell Library, UCLA" },
+    { file: "ucla-08-campus-2.jpg", caption: "Glorya Kaufman Hall, UCLA" },
+    { file: "ucla-09-botanical-garden.jpg", caption: "UCLA botanical garden", focus: "20% 50%" },
+    { file: "ucla-10-death-valley.jpg", caption: "Badwater Basin, Death Valley National Park" },
+  ],
+};
+
 /** The order used on the Photo Galleries page. */
-export const GALLERIES: Gallery[] = [shandong, sjtu, ucsd, uci];
+export const GALLERIES: Gallery[] = [shandong, sjtu, ucsd, uci, ucla];

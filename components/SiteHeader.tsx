@@ -5,6 +5,7 @@ import Link from "next/link";
 import { LogOut } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
+import BusinessCardMenu from "@/components/BusinessCardMenu";
 
 export default function SiteHeader() {
   const router = useRouter();
@@ -75,9 +76,7 @@ export default function SiteHeader() {
         </Link>
 
         <nav className="nav-links" aria-label="Main navigation">
-          <a href="/business-card.pdf" target="_blank" rel="noreferrer">
-            Business Card
-          </a>
+          <BusinessCardMenu />
 
           <a
             href="https://www.pathologygps.com"

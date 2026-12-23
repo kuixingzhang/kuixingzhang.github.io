@@ -11,34 +11,30 @@ import styles from "./SideNav.module.css";
  *   label  = small line above the title
  *   href   = where it goes
  *   match  = (optional) the link is highlighted on this path and everything under it.
- *            Leave it out for files such as the business card, which are never "current".
+ *            Leave it out for links that are never "current", such as files and /#journey.
+ * The business card and contact file are in the header (BusinessCardMenu.tsx).
  * ---------------------------------------------------------------------------------------- */
-const NAV_ITEMS = [
+const NAV_ITEMS: { label: string; title: string; href: string; match?: string }[] = [
   {
-    label: "1. Practice",
-    title: "Professional Practice",
-    href: "/professional-practice/schedule",
-    match: "/professional-practice",
-  },
-  {
-    label: "2. Education",
+    label: "1. Education",
     title: "Teaching & Education",
     href: "/teaching",
     match: "/teaching",
   },
   {
-    label: "3. Contact",
-    title: "Professional Contact",
-    href: "/business-card.vcf",
-  },
-  {
-    label: "4. Gallery",
+    label: "2. Gallery",
     title: "Photo Galleries",
     href: "/photo-galleries",
     match: "/photo-galleries",
   },
   {
-    label: "5. Journey",
+    label: "3. Practice",
+    title: "Professional Practice",
+    href: "/professional-practice/schedule",
+    match: "/professional-practice",
+  },
+  {
+    label: "4. Journey",
     title: "From Red Scarf to Microscope",
     href: "/#journey",
   },

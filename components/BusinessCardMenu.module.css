@@ -1,0 +1,55 @@
+.root {
+  position: relative;
+  display: inline-block;
+}
+
+.button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:focus-visible,
+.item:focus-visible {
+  outline: 3px solid #2f5fb3;
+  outline-offset: 2px;
+}
+
+.arrow {
+  margin-left: 0.3rem;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  left: 0;
+  z-index: 50;
+  width: max-content;
+  margin: 0;
+  padding: 0.35rem;
+  border: 1px solid #d5deea;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgb(22 33 62 / 15%);
+  list-style: none;
+}
+
+.menu .item {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-radius: 5px;
+  color: #16213e;
+  text-decoration: none;
+}
+
+.menu .item:hover {
+  background: #e8effb;
+}

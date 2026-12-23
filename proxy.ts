@@ -1,7 +1,18 @@
 import { updateSession } from "@/lib/supabase/proxy";
-import { type NextRequest } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
+
+/** Pages anyone can open without signing in, including everything under them. */
+const PUBLIC_PATHS = ["/photo-galleries"];
+
+function isPublic(pathname: string) {
+  return PUBLIC_PATHS.some((path) => pathname === path || pathname.startsWith(path + "/"));
+}
 
 export async function proxy(request: NextRequest) {
+  if (isPublic(request.nextUrl.pathname)) {
+    return NextResponse.next();
+  }
+
   return await updateSession(request);
 }
 

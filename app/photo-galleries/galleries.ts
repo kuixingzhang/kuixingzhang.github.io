@@ -172,6 +172,7 @@ export const uci: Gallery = {
     { file: "uci-35-graduation-2018-g.jpg", caption: "Department group at graduation, June 1, 2018" },
     { file: "uci-36-graduation-party-kellie-oconnor.jpg", caption: "Graduation party with Kellie O'Connor" },
     { file: "uci-37-graduation-party-family.jpg", caption: "Graduation party", focus: "50% 21%" },
+    { file: "uci-38-with-attendings.jpg", caption: "With UC Irvine attendings at a conference" },
   ],
 };
 

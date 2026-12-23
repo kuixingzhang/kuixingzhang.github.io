@@ -1,0 +1,94 @@
+export type Photo = {
+  file: string;
+  caption: string;
+  /** Optional: which part stays visible in the cropped preview, "horizontal vertical". */
+  focus?: string;
+  /** Optional: "contain" shows the whole photo in the preview instead of cropping it. */
+  fit?: "contain";
+};
+
+export type Gallery = {
+  /** Page address (/photo-galleries/<slug>) and image folder (public/images/gallery/<slug>). */
+  slug: string;
+  title: string;
+  subtitle?: string;
+  /** The photo shown on the Photo Galleries page. */
+  cover: string;
+  photos: Photo[];
+};
+
+/* ------------------------------------------------------------------------------------------
+ * EDIT HERE to change captions or add photos.
+ *   Add a photo: put the file in public/images/gallery/<slug>/ and add one line to its list.
+ *   Photos are shown, and numbered, in the order listed.
+ *   Add a gallery: add a block here, list it in GALLERIES at the bottom, and copy
+ *   uci/page.tsx into a new folder named after the slug.
+ * ---------------------------------------------------------------------------------------- */
+export const shandong: Gallery = {
+  slug: "shandong",
+  title: "Shandong Medical University",
+  subtitle: "Seven-year medical program (first two years at Shandong University), bachelor's and master's degrees",
+  cover: "smu-11-graduation-classmates.jpg",
+  photos: [
+    { file: "smu-01-portrait.jpg", caption: "Student portrait", fit: "contain" },
+    { file: "smu-02-medical-class-1994.jpg", caption: "Completing the first two years at Shandong University, June 24, 1994" },
+    { file: "smu-03-classmates-campus.jpg", caption: "With classmates at Shandong Medical University" },
+    { file: "smu-04-classmates-garden.jpg", caption: "Classmates in summer" },
+    { file: "smu-05-classmates-autumn.jpg", caption: "Classmates in autumn" },
+    { file: "smu-06-chengziya-museum.jpg", caption: "Class trip to the Chengziya Ruins Museum" },
+    { file: "smu-07-sports-field.jpg", caption: "With classmates on the sports field" },
+    { file: "smu-08-mountaintop.jpg", caption: "With classmates on Mount Tai", focus: "90% 50%" },
+    { file: "smu-09-graduation.jpg", caption: "Graduation day", focus: "50% 31%" },
+    { file: "smu-10-graduation-portrait.jpg", caption: "Graduation portrait", focus: "50% 15%" },
+    { file: "smu-11-graduation-classmates.jpg", caption: "Graduation day with classmates" },
+    { file: "smu-12-reunion-a.jpg", caption: "Reunion with classmates in Jinan" },
+    { file: "smu-13-reunion-b.jpg", caption: "Reunion with classmates in Jinan" },
+    { file: "smu-14-hot-pot.jpg", caption: "With classmate Dr. Zengjun Li" },
+  ],
+};
+
+export const uci: Gallery = {
+  slug: "uci",
+  title: "University of California, Irvine",
+  cover: "uci-02-white-coats.jpg",
+  photos: [
+    { file: "uci-01-portrait.jpg", caption: "Portrait", focus: "50% 25%" },
+    { file: "uci-02-white-coats.jpg", caption: "White coats, UC Irvine Health" },
+    { file: "uci-03-pathology-team.jpg", caption: "Pathology team, UC Irvine Health" },
+    { file: "uci-04-attendings-residents.jpg", caption: "Dr. Andrew E. Rosenberg visit" },
+    { file: "uci-05-multihead-microscope.jpg", caption: "Conference at the multi-head microscope, 2015" },
+    { file: "uci-06-scrubs.jpg", caption: "In scrubs" },
+    { file: "uci-07-poster-cap17.jpg", caption: "Poster at CAP17: myeloid sarcoma of the temporal bone" },
+    { file: "uci-08-poster-ascp.jpg", caption: "Poster at ASCP: two cases of PLNTY" },
+    { file: "uci-25-poster-bpll.jpg", caption: "Poster at ASCP: lymphoplasmacytic lymphoma transforming to B-cell prolymphocytic leukemia" },
+    { file: "uci-26-poster-igf2bp3.jpg", caption: "Poster at ASCP: IGF2BP3 expression in cervical cells" },
+    { file: "uci-09-las-vegas.jpg", caption: "Dr. John Goldblum", focus: "50% 25%" },
+    { file: "uci-10-cleveland-clinic-symposium.jpg", caption: "Cleveland Clinic pathology symposium, Las Vegas, January 2020" },
+    { file: "uci-11-dinner-2017-a.jpg", caption: "Celebration dinner, June 2017" },
+    { file: "uci-12-dinner-2017-b.jpg", caption: "Group photo at the dinner, June 2017" },
+    { file: "uci-13-dinner-colleagues.jpg", caption: "Dinner with colleagues" },
+    { file: "uci-14-dinner-2019.jpg", caption: "Graduation party" },
+    { file: "uci-15-beach-bonfire.jpg", caption: "Huntington Beach" },
+    { file: "uci-16-halloween.jpg", caption: "Halloween party" },
+    { file: "uci-17-yellowstone.jpg", caption: "Yellowstone National Park" },
+    { file: "uci-18-waterfall.jpg", caption: "Zion National Park", focus: "50% 52%" },
+    { file: "uci-19-residents-group.jpg", caption: "Dr. Andrew Folpe visit" },
+    { file: "uci-20-uc-walks-2018.jpg", caption: "UC Walks, 2018" },
+    { file: "uci-21-halloween-hospital-a.jpg", caption: "Halloween at the hospital" },
+    { file: "uci-22-halloween-hospital-b.jpg", caption: "Halloween with colleagues" },
+    { file: "uci-23-pathology-colleague.jpg", caption: "With a pathology colleague" },
+    { file: "uci-24-uci-health-backdrop.jpg", caption: "UCI Health and Honda Center, 25th anniversary", focus: "50% 36%" },
+    { file: "uci-27-evening-event.jpg", caption: "Evening event with colleagues" },
+    { file: "uci-28-family-snow.jpg", caption: "Family day in the snow" },
+    { file: "uci-29-graduation-2018-a.jpg", caption: "Pathology graduation, June 1, 2018" },
+    { file: "uci-30-graduation-2018-b.jpg", caption: "Graduation portrait, June 1, 2018", focus: "50% 7%" },
+    { file: "uci-31-graduation-2018-c.jpg", caption: "Dr. Neshat Nilforoushan", focus: "50% 10%" },
+    { file: "uci-32-graduation-2018-d.jpg", caption: "Dr. Behdokht Nowroozizadeh", focus: "50% 7%" },
+    { file: "uci-33-graduation-2018-e.jpg", caption: "Residents at graduation, June 1, 2018" },
+    { file: "uci-34-graduation-2018-f.jpg", caption: "Faculty and residents at graduation, June 1, 2018" },
+    { file: "uci-35-graduation-2018-g.jpg", caption: "Department group at graduation, June 1, 2018" },
+  ],
+};
+
+/** The order used on the Photo Galleries page. */
+export const GALLERIES: Gallery[] = [shandong, uci];

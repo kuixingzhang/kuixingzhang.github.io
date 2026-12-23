@@ -11,23 +11,23 @@
   color: #666;
 }
 
-.gallery {
-  margin-top: 2rem;
+.back {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: #2f5fb3;
+  font-size: 0.95rem;
+  text-decoration: none;
 }
 
-.heading {
-  margin: 0 0 1.25rem;
-  color: #16213e;
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1.3;
+.back:hover {
+  text-decoration: underline;
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem 1.25rem;
-  margin: 0;
+  margin: 1.5rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -69,6 +69,32 @@
   color: #767676;
   font-size: 0.85rem;
   line-height: 1.6;
+}
+
+.card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardTitle {
+  display: block;
+  margin-top: 0.75rem;
+  color: #16213e;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.card:hover .cardTitle {
+  text-decoration: underline;
+}
+
+.count {
+  display: block;
+  margin-top: 0.2rem;
+  color: #666;
+  font-size: 0.95rem;
 }
 
 @media (max-width: 640px) {

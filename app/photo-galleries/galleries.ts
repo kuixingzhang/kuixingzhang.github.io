@@ -93,6 +93,26 @@ export const sjtu: Gallery = {
   ],
 };
 
+export const sph: Gallery = {
+  slug: "sph",
+  title: "Shandong Provincial Hospital",
+  cover: "sph-05-fever-clinic-2003.jpg",
+  photos: [
+    { file: "sph-01-portrait.jpg", caption: "Portrait", fit: "contain" },
+    { file: "sph-02-dr-tongbao-liu.jpg", caption: "With Dr. Tongbao Liu" },
+    { file: "sph-03-fever-clinic-dr-yongle-sun.jpg", caption: "At the fever clinic with Dr. Yongle Sun, 2003" },
+    { file: "sph-04-hospital-hallway.jpg", caption: "In the fever clinic hallway, 2003" },
+    { file: "sph-05-fever-clinic-2003.jpg", caption: "Working at the fever clinic, 2003" },
+    { file: "sph-06-registration-desk.jpg", caption: "At the fever clinic registration desk, 2003" },
+    { file: "sph-07-window-of-the-world-1.jpg", caption: "Window of the World, Shenzhen" },
+    { file: "sph-08-lakeside-palms.jpg", caption: "By the lake, Shenzhen" },
+    { file: "sph-09-window-of-the-world-2.jpg", caption: "Niagara Falls replica, Window of the World, Shenzhen" },
+    { file: "sph-10-slender-west-lake-1.jpg", caption: "Five-Pavilion Bridge, Slender West Lake, Yangzhou" },
+    { file: "sph-11-slender-west-lake-2.jpg", caption: "Twenty-Four Bridge, Slender West Lake, Yangzhou" },
+    { file: "sph-12-garden-bridge.jpg", caption: "With colleagues on a bridge in Yangzhou" },
+  ],
+};
+
 export const ucsd: Gallery = {
   slug: "ucsd",
   title: "University of California, San Diego",
@@ -194,5 +214,29 @@ export const ucla: Gallery = {
   ],
 };
 
+export const postTraining: Gallery = {
+  slug: "post-training",
+  title: "Post-training",
+  cover: "post-14-neuschwanstein-castle.jpg",
+  photos: [
+    { file: "post-01-portrait-1.jpg", caption: "Portrait", focus: "50% 14%" },
+    { file: "post-02-portrait-2.jpg", caption: "Portrait", focus: "50% 12%" },
+    { file: "post-03-emanuel-medical-center.jpg", caption: "With colleagues at Emanuel Medical Center" },
+    { file: "post-04-turlock.jpg", caption: "California State University, Stanislaus, Turlock", focus: "50% 75%" },
+    { file: "post-05-fresno-california.jpg", caption: "Fresno, California" },
+    { file: "post-06-dr-gloria-zhang.jpg", caption: "With Dr. Gloria Zhang at the SCAPE 9th Annual Conference, 2023", focus: "50% 24%" },
+    { file: "post-07-dr-zhong-wang.jpg", caption: "With Dr. Zhong Wang at the SCAPE conference" },
+    { file: "post-08-scape-friends.jpg", caption: "With friends at the SCAPE conference" },
+    { file: "post-09-smu-alumni.jpg", caption: "With Shandong Medical University alumni at the SCAPE conference" },
+    { file: "post-10-dr-hongzhi-zou-dr-guodong-li.jpg", caption: "With Dr. Hongzhi Zou and Dr. Guodong Li" },
+    { file: "post-11-dr-li-huang.jpg", caption: "With Dr. Li Huang at a Shanghai Jiao Tong University School of Medicine alumni event", focus: "50% 57%" },
+    { file: "post-12-lake-tahoe.jpg", caption: "Lake Tahoe" },
+    { file: "post-13-big-sur.jpg", caption: "Big Sur, California", focus: "10% 50%" },
+    { file: "post-14-neuschwanstein-castle.jpg", caption: "Neuschwanstein Castle, Germany", focus: "30% 50%" },
+    { file: "post-15-lucerne.jpg", caption: "Lucerne, Switzerland" },
+    { file: "post-16-jungfrau.jpg", caption: "Jungfrau, Switzerland" },
+  ],
+};
+
 /** The order used on the Photo Galleries page. */
-export const GALLERIES: Gallery[] = [shandong, sjtu, ucsd, uci, ucla];
+export const GALLERIES: Gallery[] = [shandong, sjtu, sph, ucsd, uci, ucla, postTraining];

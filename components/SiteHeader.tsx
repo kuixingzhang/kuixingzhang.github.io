@@ -91,7 +91,7 @@ export default function SiteHeader() {
             target="_blank"
             rel="noreferrer"
           >
-            星河草堂
+            Starlit Cottage
           </a>
 
           {checkingAuth ? (

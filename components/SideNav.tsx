@@ -32,10 +32,10 @@ const NAV_ITEMS = [
     href: "/business-card.vcf",
   },
   {
-    label: "4. Documents",
-    title: "Document Management",
-    href: "/documents",
-    match: "/documents",
+    label: "4. Gallery",
+    title: "Photo Galleries",
+    href: "/photo-galleries",
+    match: "/photo-galleries",
   },
   {
     label: "5. Journey",

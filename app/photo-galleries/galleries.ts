@@ -31,6 +31,8 @@ export const shandong: Gallery = {
   cover: "smu-11-graduation-classmates.jpg",
   photos: [
     { file: "smu-01-portrait.jpg", caption: "Student portrait", fit: "contain" },
+    { file: "smu-15-medical-class-1992.jpg", caption: "Military training with classmates, 1992", focus: "0% 50%" },
+    { file: "smu-16-class-1993.jpg", caption: "With classmates at the Shandong University gate, 1993" },
     { file: "smu-02-medical-class-1994.jpg", caption: "Completing the first two years at Shandong University, June 24, 1994" },
     { file: "smu-03-classmates-campus.jpg", caption: "With classmates at Shandong Medical University" },
     { file: "smu-04-classmates-garden.jpg", caption: "Classmates in summer" },
@@ -44,6 +46,50 @@ export const shandong: Gallery = {
     { file: "smu-12-reunion-a.jpg", caption: "Reunion with classmates in Jinan" },
     { file: "smu-13-reunion-b.jpg", caption: "Reunion with classmates in Jinan" },
     { file: "smu-14-hot-pot.jpg", caption: "With classmate Dr. Zengjun Li" },
+  ],
+};
+
+export const sjtu: Gallery = {
+  slug: "sjtu",
+  title: "Shanghai Jiaotong University (Shanghai Second Medical University)",
+  cover: "sju-028.jpg",
+  photos: [
+    { file: "sju-001.jpg", caption: "Coconut palms, Hainan" },
+    { file: "sju-002.jpg", caption: "On a chain bridge in the woods", focus: "50% 35%" },
+    { file: "sju-003.jpg", caption: "Pagoda and autumn leaves" },
+    { file: "sju-004.jpg", caption: "On the boat" },
+    { file: "sju-005.jpg", caption: "Playing cards in the ship cabin" },
+    { file: "sju-006.jpg", caption: "Among the trees" },
+    { file: "sju-007.jpg", caption: "On the rocky shore" },
+    { file: "sju-008.jpg", caption: "Group photo on Mount Putuo" },
+    { file: "sju-009.jpg", caption: "By the lotus pond, Mount Putuo" },
+    { file: "sju-010.jpg", caption: "Feeding a deer, Hainan" },
+    { file: "sju-011.jpg", caption: "In traditional costume, Hainan" },
+    { file: "sju-012.jpg", caption: "Dinner with friends" },
+    { file: "sju-013.jpg", caption: "With a friend" },
+    { file: "sju-014.jpg", caption: "People's Square, Shanghai" },
+    { file: "sju-015.jpg", caption: "The Bund, Shanghai" },
+    { file: "sju-016.jpg", caption: "Picnic on the grass" },
+    { file: "sju-017.jpg", caption: "With friends on the chain bridge" },
+    { file: "sju-018.jpg", caption: "With friends in a water town" },
+    { file: "sju-019.jpg", caption: "With friends at West Lake, Hangzhou" },
+    { file: "sju-020.jpg", caption: "A break by West Lake, Hangzhou" },
+    { file: "sju-021.jpg", caption: "At the PhD dissertation defense" },
+    { file: "sju-022.jpg", caption: "PhD dissertation defense, Shanghai Institute of Hypertension, 2002" },
+    { file: "sju-023.jpg", caption: "With friends on the chain bridge" },
+    { file: "sju-024.jpg", caption: "Presenting at the PhD dissertation defense" },
+    { file: "sju-025.jpg", caption: "After the PhD dissertation defense" },
+    { file: "sju-026.jpg", caption: "Graduation day, Shanghai Institute of Hypertension" },
+    { file: "sju-027.jpg", caption: "Graduation day with a classmate" },
+    { file: "sju-028.jpg", caption: "Graduation day with classmates" },
+    { file: "sju-029.jpg", caption: "Graduation day at the institute" },
+    { file: "sju-030.jpg", caption: "Graduation day, Shanghai Institute of Hypertension" },
+    { file: "sju-031.jpg", caption: "Dr. Aijun Sun", focus: "50% 44%" },
+    { file: "sju-032.jpg", caption: "At the beach" },
+    { file: "sju-033.jpg", caption: "Dr. Guangwu Xu", focus: "50% 25%" },
+    { file: "sju-034.jpg", caption: "SCAPE 9th Annual Conference, San Gabriel, California, 2023", focus: "50% 35%" },
+    { file: "sju-035.jpg", caption: "With colleagues in New Orleans" },
+    { file: "sju-036.jpg", caption: "Dr. Lulu Wang" },
   ],
 };
 
@@ -93,4 +139,4 @@ export const uci: Gallery = {
 };
 
 /** The order used on the Photo Galleries page. */
-export const GALLERIES: Gallery[] = [shandong, uci];
+export const GALLERIES: Gallery[] = [shandong, sjtu, uci];

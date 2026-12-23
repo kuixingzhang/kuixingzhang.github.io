@@ -24,6 +24,25 @@ export type Gallery = {
  *   Add a gallery: add a block here, list it in GALLERIES at the bottom, and copy
  *   uci/page.tsx into a new folder named after the slug.
  * ---------------------------------------------------------------------------------------- */
+export const hometown: Gallery = {
+  slug: "hometown",
+  title: "Hometown",
+  cover: "home-05-old-family-1.jpg",
+  photos: [
+    { file: "home-01-starting-school.jpg", caption: "Starting school" },
+    { file: "home-02-childhood-friends.jpg", caption: "With Kegang Ma, Ruitang Wang, and Jianguo Chang" },
+    { file: "home-03-move-to-jiazhen.jpg", caption: "After moving to Jiazhen", fit: "contain" },
+    { file: "home-04-weixian-zhang.jpg", caption: "With Weixian Zhang" },
+    { file: "home-05-old-family-1.jpg", caption: "Family at the old home" },
+    { file: "home-06-old-family-home.jpg", caption: "At the old family home" },
+    { file: "home-07-zengmin-gong-kegang-ma.jpg", caption: "With Zengmin Gong and Kegang Ma" },
+    { file: "home-08-zhenbo-luan.jpg", caption: "With Zhenbo Luan" },
+    { file: "home-09-peiming-wang-peilong-duan.jpg", caption: "With Peiming Wang and Peilong Duan" },
+    { file: "home-10-old-family-2.jpg", caption: "Family meal at the old home" },
+    { file: "home-11-mom-and-i.jpg", caption: "Mom and I" },
+  ],
+};
+
 export const shandong: Gallery = {
   slug: "shandong",
   title: "Shandong Medical University",
@@ -239,4 +258,4 @@ export const postTraining: Gallery = {
 };
 
 /** The order used on the Photo Galleries page. */
-export const GALLERIES: Gallery[] = [shandong, sjtu, sph, ucsd, uci, ucla, postTraining];
+export const GALLERIES: Gallery[] = [hometown, shandong, sjtu, sph, ucsd, uci, ucla, postTraining];

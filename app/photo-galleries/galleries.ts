@@ -87,6 +87,8 @@ export const uci: Gallery = {
     { file: "uci-33-graduation-2018-e.jpg", caption: "Residents at graduation, June 1, 2018" },
     { file: "uci-34-graduation-2018-f.jpg", caption: "Faculty and residents at graduation, June 1, 2018" },
     { file: "uci-35-graduation-2018-g.jpg", caption: "Department group at graduation, June 1, 2018" },
+    { file: "uci-36-graduation-party-kellie-oconnor.jpg", caption: "Graduation party with Kellie O'Connor" },
+    { file: "uci-37-graduation-party-family.jpg", caption: "Graduation party", focus: "50% 21%" },
   ],
 };
 

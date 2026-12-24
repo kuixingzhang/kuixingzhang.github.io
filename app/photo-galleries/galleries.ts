@@ -236,7 +236,7 @@ export const ucla: Gallery = {
 export const postTraining: Gallery = {
   slug: "post-training",
   title: "Post-training",
-  cover: "post-14-neuschwanstein-castle.jpg",
+  cover: "post-16-jungfrau.jpg",
   photos: [
     { file: "post-01-portrait-1.jpg", caption: "Portrait", focus: "50% 14%" },
     { file: "post-02-portrait-2.jpg", caption: "Portrait", focus: "50% 12%" },

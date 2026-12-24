@@ -191,7 +191,7 @@ export const sjtu: Gallery = {
       focus: "50% 35%",
     },
     { file: "sju-035.jpg", caption: "With colleagues in New Orleans" },
-    { file: "sju-036.jpg", caption: "Dr. Lulu Wang" },
+    { file: "sju-036.jpg", caption: "Dr. Lu Wang" },
   ],
 };
 

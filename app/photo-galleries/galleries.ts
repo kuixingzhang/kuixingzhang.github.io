@@ -27,7 +27,7 @@ export type Gallery = {
 export const hometown: Gallery = {
   slug: "hometown",
   title: "Hometown",
-  cover: "home-03-move-to-jiazhen.jpg",
+  cover: "home-08-zhenbo-luan.jpg",
   photos: [
     { file: "home-01-starting-school.jpg", caption: "Starting school" },
     {
@@ -133,7 +133,7 @@ export const shandong: Gallery = {
 export const sjtu: Gallery = {
   slug: "sjtu",
   title: "Shanghai Jiaotong University (Shanghai Second Medical University)",
-  cover: "sju-028.jpg",
+  cover: "sju-022.jpg",
   photos: [
     { file: "sju-001.jpg", caption: "Coconut palms, Hainan" },
     {
@@ -245,7 +245,7 @@ export const sph: Gallery = {
 export const ucsd: Gallery = {
   slug: "ucsd",
   title: "University of California, San Diego",
-  cover: "ucsd-14-coronado.jpg",
+  cover: "ucsd-29-empire-state-building.jpg",
   photos: [
     { file: "ucsd-01-dr-dan-oconnor-1.jpg", caption: "Dr. Dan O'Connor" },
     {
@@ -338,7 +338,7 @@ export const ucsd: Gallery = {
 export const uci: Gallery = {
   slug: "uci",
   title: "University of California, Irvine",
-  cover: "uci-02-white-coats.jpg",
+  cover: "uci-07-poster-cap17.jpg",
   photos: [
     { file: "uci-01-portrait.jpg", caption: "Portrait", focus: "50% 25%" },
     {
@@ -476,7 +476,7 @@ export const uci: Gallery = {
 export const ucla: Gallery = {
   slug: "ucla",
   title: "University of California, Los Angeles",
-  cover: "ucla-01-graduation-2020.jpg",
+  cover: "ucla-02-santa-monica.jpg",
   photos: [
     {
       file: "ucla-01-graduation-2020.jpg",

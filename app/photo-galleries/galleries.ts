@@ -56,6 +56,13 @@ export const hometown: Gallery = {
       caption: "Family meal at the old home",
     },
     { file: "home-11-mom-and-i.jpg", caption: "Mom and I" },
+    { file: "home-12-parents.jpg", caption: "My parents", focus: "50% 30%" },
+    { file: "home-13-family.jpg", caption: "Family photo at home" },
+    {
+      file: "home-14-big-family.jpg",
+      caption: "Extended family gathering, February 14, 2002",
+    },
+    { file: "home-15-liaocheng.jpg", caption: "With friends in Liaocheng" },
   ],
 };
 
@@ -127,6 +134,10 @@ export const shandong: Gallery = {
       caption: "Reunion with classmates in Jinan",
     },
     { file: "smu-14-hot-pot.jpg", caption: "With classmate Dr. Zengjun Li" },
+    {
+      file: "smu-17-shanghai.jpg",
+      caption: "With the bronze lion on the Bund, Shanghai",
+    },
   ],
 };
 
@@ -192,6 +203,11 @@ export const sjtu: Gallery = {
     },
     { file: "sju-035.jpg", caption: "With colleagues in New Orleans" },
     { file: "sju-036.jpg", caption: "Dr. Lu Wang" },
+    {
+      file: "sju-037.jpg",
+      caption: "PhD graduation portrait",
+      focus: "50% 8%",
+    },
   ],
 };
 
@@ -238,6 +254,11 @@ export const sph: Gallery = {
     {
       file: "sph-12-garden-bridge.jpg",
       caption: "With colleagues on a bridge in Yangzhou",
+    },
+    { file: "sph-13-jinan.jpg", caption: "By the water in Jinan" },
+    {
+      file: "sph-14-quancheng-plaza.jpg",
+      caption: "Family at Quancheng Square, Jinan",
     },
   ],
 };
@@ -331,6 +352,50 @@ export const ucsd: Gallery = {
     {
       file: "ucsd-29-empire-state-building.jpg",
       caption: "Empire State Building, New York",
+    },
+    { file: "ucsd-30-lab.jpg", caption: "In the lab" },
+    {
+      file: "ucsd-31-palo-alto-training.jpg",
+      caption: "Training in Palo Alto, California",
+    },
+    { file: "ucsd-32-cttr.jpg", caption: "With colleagues at a CTTR meeting" },
+    { file: "ucsd-33-san-diego-bay.jpg", caption: "San Diego Bay" },
+    { file: "ucsd-34-birch-aquarium.jpg", caption: "Birch Aquarium, La Jolla" },
+    { file: "ucsd-35-safari-park.jpg", caption: "San Diego Zoo Safari Park" },
+    {
+      file: "ucsd-36-zoo-skyfari.jpg",
+      caption: "On the aerial tram, San Diego Zoo",
+    },
+    {
+      file: "ucsd-37-balboa-park.jpg",
+      caption: "Christmas at Balboa Park, San Diego",
+      focus: "50% 100%",
+    },
+    {
+      file: "ucsd-38-laguna-beach-friends.jpg",
+      caption: "With friends in Laguna Beach, June 19, 2011",
+    },
+    {
+      file: "ucsd-39-yosemite.jpg",
+      caption: "Camping in Yosemite National Park",
+    },
+    {
+      file: "ucsd-40-golden-gate.jpg",
+      caption: "Golden Gate Bridge, San Francisco",
+      focus: "50% 38%",
+    },
+    {
+      file: "ucsd-41-grand-canyon.jpg",
+      caption: "Grand Canyon National Park, Arizona",
+    },
+    {
+      file: "ucsd-42-phoenix.jpg",
+      caption: "Lunch in Phoenix, Arizona",
+      focus: "50% 4%",
+    },
+    {
+      file: "ucsd-43-united-nations.jpg",
+      caption: "UN Security Council Chamber, New York",
     },
   ],
 };
@@ -470,6 +535,68 @@ export const uci: Gallery = {
       file: "uci-38-with-attendings.jpg",
       caption: "With UC Irvine attendings at a conference",
     },
+    {
+      file: "uci-39-graduation-2019-residency-certificate.jpg",
+      caption: "Completing the AP/CP pathology residency, June 7, 2019",
+      fit: "contain",
+    },
+    {
+      file: "uci-40-graduation-2019-arquilla-award.jpg",
+      caption: "Edward R. Arquilla Award for Excellence in Research, June 2019",
+    },
+    {
+      file: "uci-41-graduation-2019-bostick-award.jpg",
+      caption:
+        "Warren L. Bostick Award for Excellence in Resident Teaching, June 2019",
+    },
+    {
+      file: "uci-42-graduation-2019-presentation.jpg",
+      caption: "Certificate presentation at graduation, June 7, 2019",
+    },
+    {
+      file: "uci-43-graduation-2019-group.jpg",
+      caption: "Group photo at graduation, June 7, 2019",
+    },
+    {
+      file: "uci-44-graduation-2019-colleagues.jpg",
+      caption: "With colleagues at graduation, June 7, 2019",
+    },
+    {
+      file: "uci-45-graduation-2019-faculty.jpg",
+      caption: "At graduation, June 7, 2019",
+      focus: "50% 13%",
+    },
+    {
+      file: "uci-46-graduation-2019-family.jpg",
+      caption: "With family and colleagues at graduation, June 7, 2019",
+    },
+    { file: "uci-47-dr-kim-retirement.jpg", caption: "Dr. Kim's retirement" },
+    {
+      file: "uci-48-halloween-white-coats.jpg",
+      caption: "Halloween with colleagues",
+      focus: "50% 77%",
+    },
+    {
+      file: "uci-49-san-francisco-csp.jpg",
+      caption: "Dinner in San Francisco during the CSP meeting",
+    },
+    {
+      file: "uci-50-san-francisco-bay-bridge.jpg",
+      caption: "Bay Bridge, San Francisco",
+    },
+    {
+      file: "uci-51-yellowstone-mammoth.jpg",
+      caption: "Mammoth Hot Springs, Yellowstone National Park",
+    },
+    {
+      file: "uci-52-huntington-beach-bonfire.jpg",
+      caption: "Bonfire at Huntington Beach",
+    },
+    {
+      file: "uci-53-huntington-beach-john-paul-graff.jpg",
+      caption: "With John Paul Graff at Huntington Beach",
+      focus: "50% 44%",
+    },
   ],
 };
 
@@ -512,6 +639,15 @@ export const ucla: Gallery = {
     {
       file: "ucla-10-death-valley.jpg",
       caption: "Badwater Basin, Death Valley National Park",
+    },
+    {
+      file: "ucla-11-housestaff-2019.jpg",
+      caption: "UCLA Pathology and Laboratory Medicine housestaff, July 2019",
+    },
+    {
+      file: "ucla-12-pathology-2019.jpg",
+      caption:
+        "UCLA Department of Pathology and Laboratory Medicine, July 2019",
     },
   ],
 };
